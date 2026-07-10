@@ -1,0 +1,50 @@
+# PowerShell
+*.ps1xml
+*.pssproj
+*.psm1
+*.psd1
+*.psc1
+*.ps1
+
+# CSV Files (for security - don't commit user data)
+*.csv
+*.xlsx
+*.xls
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Credentials and sensitive data
+credentials.txt
+*.credentials
+*.secret
+config.local.ps1
+
+# Virtual environments
+venv/
+venv3/
+.venv
+
+# Node modules (if using any)
+node_modules/
+
+# Package files
+*.nupkg
